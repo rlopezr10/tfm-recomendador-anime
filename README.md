@@ -25,10 +25,10 @@ Los notebooks deben ejecutarse en este orden. Cada uno usa como entrada la salid
 
 | Notebook | Contenido |
 |---|---|
-| `01_carga_limpieza_reduccion.ipynb` | Carga de los CSV, conversión a Parquet, control de calidad, limpieza del catálogo y de las interacciones, filtrado y muestra representativa |
-| `02_analisis_exploratorio.ipynb` | Análisis exploratorio con Spark SQL: catálogo, valoraciones, popularidad, usuarios y abandono. Exporta las figuras y las tablas para Power BI |
-| `03a_popularidad_als.ipynb` | Partición de los datos, métricas, modelo de popularidad, prueba de viabilidad con el conjunto completo, validación cruzada y modelo ALS final |
-| `03b_contenido_hibrido.ipynb` | Modelo de contenido, modelo híbrido con ajuste de pesos, evaluación comparativa, arranque en frío y animes similares |
+| `tfm-1-carga-datos.ipynb` | Carga de los CSV, conversión a Parquet, control de calidad, limpieza del catálogo y de las interacciones, filtrado y muestra representativa |
+| `tfm-2-analisis-datos.ipynb` | Análisis exploratorio con Spark SQL: catálogo, valoraciones, popularidad, usuarios y abandono. Exporta las figuras y las tablas para Power BI |
+| `tfm-3a-recomendaci-n1-pop-y-als.ipynb` | Partición de los datos, métricas, modelo de popularidad, prueba de viabilidad con el conjunto completo, validación cruzada y modelo ALS final |
+| `tfm-3b-recomendaci-n2-contenido-e-h-brido.ipynb` | Modelo de contenido, modelo híbrido con ajuste de pesos, evaluación comparativa, arranque en frío y animes similares |
 
 ## Entorno
 
